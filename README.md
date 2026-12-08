@@ -1,106 +1,91 @@
-# Hi there, I'm Ushashree M 👋
+# Ushashree M
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow_@usha1101-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/usha1101)
+**Third-Year Computer Science & Engineering Student · REVA University, Bengaluru**  
+AI Engineering · Applied Machine Learning · Intelligent Automation · Backend & Full-Stack Development
 
----
-
-### 🎓 About Me
-
-I am a **B.Tech Artificial Intelligence & Data Science** student at **Reva University, Bengaluru**. I am passionate about applying machine learning, data analysis, and software development to build real-world intelligent applications.
-
-- 🔭 **Focus Areas:** Machine Learning, Predictive Modeling, Exploratory Data Analysis, and Web-based AI Applications.
-- 🛠️ **Current Work:** Developing end-to-end machine learning pipelines from preprocessing to model deployment.
-- 💡 **Core Philosophy:** Clean code, reproducible ML workflows, and practical user interfaces.
-- 🎯 **Actively Seeking:** AI/ML Engineering & Software Development Internships.
+[![GitHub](https://img.shields.io/badge/GitHub-@usha1101-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/usha1101)
+[![Email](https://img.shields.io/badge/Email-ushashree.malluri%40gmail.com-0A66C2?style=flat-square&logo=gmail&logoColor=white)](mailto:ushashree.malluri@gmail.com)
 
 ---
 
-### 🛠️ Technical Stack & Tooling
+### About Me
 
-```
-  Core Languages      : Python · HTML5 · CSS3 · SQL/JSON
-  Data Science & ML   : Scikit-learn · Pandas · NumPy · Matplotlib · Seaborn
-  ML Architectures    : Support Vector Machines (SVM) · Random Forests · K-Nearest Neighbors (KNN)
-  Model Optimization  : GridSearchCV · RandomizedSearchCV · Hyperparameter Tuning · StandardScaler
-  Web & Deployment    : Flask · Gunicorn · Python http.server · REST APIs
-  Tools & Environments: Git · GitHub · Jupyter Notebooks · VS Code
-```
+I am a third-year **B.Tech Computer Science & Engineering** student at **REVA University**, building production-minded AI systems, multi-agent workflows, backend APIs, and full-stack web applications. My focus is on shipping reliable, testable software—combining LLM orchestration, RAG, optimization, and applied machine learning with clean REST architectures and modern frontends.
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/numpy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-</p>
+- **Core Interests:** AI Engineering, Applied Machine Learning, Intelligent Automation, Backend Engineering, Full-Stack Development
+- **Engineering Priorities:** Modular service design, strict schema validation (Pydantic v2 / TypeScript), automated test coverage, and defensive fallback design
+- **Open To:** AI Engineer, AI/ML Engineer, and Full-Stack Developer internships & placement opportunities
 
 ---
 
-### 🌟 Featured Projects
+### Featured Projects
 
-#### 1. [🌸 Iris SVM Classifier Web Application](https://github.com/usha1101/svm-iris-classifier)
-> **End-to-End Machine Learning Web Application with Flask & Scikit-learn**
-- Implemented Support Vector Classification (SVC) comparing **Linear, RBF, and Polynomial kernels** alongside automated hyperparameter tuning using **GridSearchCV** and **RandomizedSearchCV**.
-- Built an interactive, custom-styled web frontend powered by **Flask** and packaged with **Gunicorn** for cloud deployment.
-- **Tech Stack:** Python, Flask, Scikit-learn, Pandas, Gunicorn, HTML5, CSS3.
-- [Explore Repository →](https://github.com/usha1101/svm-iris-classifier)
+#### 1. [MediTrace](https://github.com/usha1101/MediTrace) — Ambient Clinical Copilot with Real-Time Safety Verification
+> **LangGraph · Google Gemini · Qdrant RAG · faster-whisper · FastAPI · Streamlit**
+- Built a 7-stage stateful **LangGraph** clinical workflow separating input validation, structured clinical entity extraction, Qdrant RAG guideline retrieval, real-time allergy/medication safety verification, and evidence-grounded SOAP note generation.
+- Supports local on-device audio transcription (`faster-whisper`) alongside deterministic offline mock engines for testing and development.
+- **Verified Quality:** **493 automated tests passing** (`pytest`) covering unit services, API endpoints, client error handling, and full LangGraph workflows.
 
-#### 2. [💳 Credit Card Fraud Detection with Random Forest](https://github.com/usha1101/credit_card_fraud_detect_randomforests)
-> **Extreme Class Imbalance Anomaly Detection on 284,000+ Transactions**
-- Tackled severe real-world class imbalance (0.17% fraud transactions) using **RandomForestClassifier**.
-- Evaluated models using rigorous metrics: **99.96% Accuracy**, **94.12% Precision**, **81.63% Recall**, and **0.8743 F1-Score**.
-- Conducted exploratory data analysis, transaction amount distributions, and correlation heatmaps.
-- **Tech Stack:** Python, Scikit-learn, Pandas, Seaborn, Matplotlib, Jupyter.
-- [Explore Repository →](https://github.com/usha1101/credit_card_fraud_detect_randomforests)
+#### 2. [LOGIPULSE (`Logistics`)](https://github.com/usha1101/Logistics) — Self-Optimizing Logistics Digital Twin
+> **FastAPI · SQLAlchemy 2.0 · Alembic · NetworkX · Google OR-Tools · Multi-Agent AI · React 19 · TypeScript · Docker**
+- Full-stack supply chain digital twin combining a 12-stage modular FastAPI backend (13 Alembic migrations, Argon2 + JWT RBAC, Redis Pub/Sub simulation worker, ReportLab PDF reporting) with an 11-view React 19 + TypeScript command center (Leaflet network maps, Three.js 3D scene, Recharts).
+- Implements a **6-agent AI intelligence layer** (`Coordinator`, `DisruptionAnalysis`, `Routing`, `Fleet`, `Warehouse`, `OrderPriority`) paired with **Google OR-Tools** recovery optimization.
+- **Verified Quality:** **441 backend unit and integration tests passing** (`pytest`).
 
-#### 3. [🎓 Student Placement Prediction (KNN)](https://github.com/usha1101/Student_placement_KNN)
-> **Supervised Classification Pipeline with Feature Engineering & Scaling**
-- Built a placement prediction pipeline using **K-Nearest Neighbors (KNN)**.
-- Performed end-to-end preprocessing: one-hot encoding on categorical attributes (`branch`, `hackathons`), label encoding on targets, and feature standardization via `StandardScaler`.
-- Implemented an automated search across neighbor values ($k=1$ to $20$) to identify the optimal bias-variance tradeoff.
-- **Tech Stack:** Python, Scikit-learn, Pandas, NumPy, StandardScaler.
-- [Explore Repository →](https://github.com/usha1101/Student_placement_KNN)
+#### 3. [ZeroGuard (`CyberSecurity-Project`)](https://github.com/usha1101/CyberSecurity-Project) — AI Zero-Day & Logic Flaw Detection Engine
+> **Python AST · Groq / Gemini / Ollama · CVSS v3.1 · FastAPI · Node.js**
+- Tri-engine AppSec analyzer pairing deterministic Python AST sink/source triage with multi-provider LLM semantic reasoning (Groq, Gemini, Ollama, plus offline heuristic fallback) to uncover multi-step logic flaws such as TOCTOU race conditions, mass assignment, and unsafe deserialization.
+- Generates taint flow graphs, computes **FIRST.org CVSS v3.1** vectors, and produces AST-verified self-healing unified diff patches (`24 passing tests`).
 
-#### 4. [🚀 Multi-Branch Career Skill Gap Detector](https://github.com/usha1101/skill-gap-detector)
-> **Zero-Dependency Career Readiness & Roadmap Generator**
-- Developed a lightweight web utility using Python's standard library `http.server` to identify skill deficits across engineering disciplines (CS, Mechanical, ECE, EEE, VLSI, Civil).
-- Computes role readiness match percentages and dynamically renders personalized skill learning roadmaps.
-- **Tech Stack:** Python (Standard Library), HTML5, CSS3, JSON.
-- [Explore Repository →](https://github.com/usha1101/skill-gap-detector)
+#### 4. [CampusResolve](https://github.com/usha1101/CampusResolve-Smart-Campus-Complaint-and-Grievance-Management-System) — Smart Campus Grievance Management System
+> **FastAPI · SQLAlchemy 2.0 · Alembic · Google Gemini · React 19 · Tailwind CSS v4 · Supabase Storage**
+- Full-stack role-based grievance platform (`Student`, `Staff`, `Admin`) featuring an enforced complaint state machine, audit status history, attachment upload security, SLA analytics, and defensive Google Gemini AI triage (`21 passing tests`).
 
-#### 5. [📝 AI-Assisted Technical Documentation Generator](https://github.com/usha1101/AI-Assisted-Technical-Documentation-Generator)
-> **Automated Code Summarization & AST-Guided Docstring Injection Engine**
-- Combines Python Abstract Syntax Tree (AST) analysis with local Seq2Seq transformer summarization using `Salesforce/codet5-base-multi-sum`.
-- Extracts signatures, argument types, defaults, and raised exceptions; generates docstrings in Google, Sphinx, NumPy, or Concise styles; and safely injects them in-place with precise indentation preservation.
-- Served through an asynchronous FastAPI REST backend and a dark-themed interactive Streamlit chat interface.
-- **Attribution & Roles:** Original concept & model integration by [Nithin Reddy](https://github.com/nithinreddy18) ([@nithinreddy18](https://github.com/nithinreddy18)); enhanced architecture, AST signature extraction, in-place injection engine, multi-style formatting, test suite, and maintainer by [Usha](https://github.com/usha1101) ([@usha1101](https://github.com/usha1101)).
-- **Tech Stack:** Python, AST, PyTorch, Hugging Face Transformers, FastAPI, Streamlit, Pydantic v2.
-- [Explore Repository →](https://github.com/usha1101/AI-Assisted-Technical-Documentation-Generator)
+#### 5. [PeriShield AI (`Large-Scale-Time-Series-Forecasting-System`)](https://github.com/usha1101/Large-Scale-Time-Series-Forecasting-System) — Hybrid Perishable Demand Forecasting
+> **PyTorch LSTM · Scikit-learn · XGBoost · FastAPI · React · Docker**
+- End-to-end retail demand forecasting platform combining a Random Forest tabular regressor and a 2-layer PyTorch LSTM (14-day windows) via an XGBoost stacking meta-learner, served through FastAPI and an interactive React analytics dashboard.
 
-#### 6. [📈 Large-Scale Time Series Forecasting System (PeriShield AI)](https://github.com/usha1101/Large-Scale-Time-Series-Forecasting-System)
-> **Enterprise Hybrid Demand Forecasting for Retail Supply Chains**
-- End-to-end time-series forecasting system engineered to predict multi-store daily demand for perishable goods.
-- Features automated temporal preprocessing, cyclical calendar encodings, and rolling window feature engineering.
-- Implements a hybrid stacking ensemble architecture combining a Random Forest tabular regressor with a PyTorch 2-layer Deep LSTM synthesized via an XGBoost meta-learner.
-- Served through asynchronous FastAPI endpoints and an interactive React analytics dashboard.
-- **Tech Stack:** Python, PyTorch, Scikit-learn, XGBoost, FastAPI, React, Docker.
-- [Explore Repository →](https://github.com/usha1101/Large-Scale-Time-Series-Forecasting-System)
+#### 6. [AI-Assisted Technical Documentation Generator](https://github.com/usha1101/AI-Assisted-Technical-Documentation-Generator) — AST-Guided CodeT5 Docstring Engine
+> **Python AST · Hugging Face CodeT5 · PyTorch · FastAPI · Streamlit**
+- Combines Python AST signature/exception extraction with local `Salesforce/codet5-base-multi-sum` summarization to format Google, Sphinx, NumPy, or Concise docstrings and inject them safely in-place (`22 passing tests`).
+- *Attribution:* Original concept & model integration by [@nithinreddy18](https://github.com/nithinreddy18); enhanced architecture, AST extraction, injection engine, multi-style formatting, test suite, and maintenance by [@usha1101](https://github.com/usha1101).
 
 ---
 
-### 📊 GitHub Activity & Statistics
+### Applied Machine Learning & Utilities
+
+| Repository | Focus | Highlights & Stack |
+| :--- | :--- | :--- |
+| [credit_card_fraud_detect_randomforests](https://github.com/usha1101/credit_card_fraud_detect_randomforests) | Imbalanced Anomaly Detection | Random Forest on 284,807 transactions (0.17% fraud): 94.12% precision, 81.63% recall, 0.8743 F1 (`scikit-learn`, `pandas`, Jupyter) |
+| [Student_placement_KNN](https://github.com/usha1101/Student_placement_KNN) | Supervised Classification | KNN pipeline with leakage-free `StandardScaler` & $k \in [1, 20]$ search achieving 91.75% test accuracy on 10,000 records |
+| [svm-iris-classifier](https://github.com/usha1101/svm-iris-classifier) | ML Web Deployment | Multi-kernel SVM evaluation deployed via Flask + Gunicorn (`SVC`, Flask, Jinja2) |
+| [skill-gap-detector](https://github.com/usha1101/skill-gap-detector) | Zero-Dependency Web Tool | Pure Python `http.server` career readiness & learning roadmap generator across 3 branches and 21 roles |
+
+---
+
+### Technical Skills
+
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | Python, JavaScript, TypeScript, SQL, HTML5, CSS3 |
+| **AI Engineering & Automation** | LangGraph, Multi-Agent Systems, RAG, Qdrant, Google Gemini API, Groq API, Ollama, Hugging Face Transformers (`CodeT5`), `faster-whisper`, Python AST Analysis |
+| **Machine Learning & Optimization** | PyTorch (LSTM), Scikit-learn, XGBoost, Google OR-Tools, NetworkX, Pandas, NumPy, Matplotlib, Seaborn |
+| **Backend Engineering** | FastAPI, Flask, Uvicorn, Gunicorn, Pydantic v2, SQLAlchemy 2.0, Alembic, JWT / RBAC, Argon2 / bcrypt, REST APIs, Redis Pub/Sub |
+| **Frontend & Visualization** | React 19, Vite, TypeScript, Tailwind CSS v4, TanStack Query, Streamlit, Leaflet, Three.js, Recharts |
+| **Databases, DevOps & Testing** | PostgreSQL, SQLite, Supabase Storage, Docker, Docker Compose, Pytest, `httpx`, Git & GitHub |
+
+---
+
+### GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=usha1101&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="Ushashree's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=usha1101&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=usha1101&show_icons=true&theme=github_dark&hide_border=true" alt="Ushashree's GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=usha1101&layout=compact&theme=github_dark&hide_border=true" alt="Ushashree's Top Languages" />
 </p>
 
 ---
 
-### 📬 Connect With Me
+### Contact
 
-- **GitHub:** [@usha1101](https://github.com/usha1101)
-- **Open to:** AI/ML Internships, Research Collaborations, and Software Engineering opportunities.
+- **GitHub:** [github.com/usha1101](https://github.com/usha1101)
+- **Email:** [ushashree.malluri@gmail.com](mailto:ushashree.malluri@gmail.com)
