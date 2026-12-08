@@ -10,7 +10,7 @@ AI Engineering · Applied Machine Learning · Intelligent Automation · Backend 
 
 ### About Me
 
-I am a third-year **B.Tech Computer Science & Engineering** student at **REVA University**, building production-minded AI systems, multi-agent workflows, backend APIs, and full-stack web applications. My focus is on shipping reliable, testable software—combining LLM orchestration, RAG, optimization, and applied machine learning with clean REST architectures and modern frontends.
+I am a third-year **B.Tech Computer Science & Engineering** student at **REVA University**, building production-minded AI systems, multi-agent workflows, backend APIs, and full-stack web applications. My focus is on shipping reliable, testable software—combining LLM orchestration, generative AI, RAG, optimization, and applied machine learning with clean REST architectures and modern frontends.
 
 - **Core Interests:** AI Engineering, Applied Machine Learning, Intelligent Automation, Backend Engineering, Full-Stack Development
 - **Engineering Priorities:** Modular service design, strict schema validation (Pydantic v2 / TypeScript), automated test coverage, and defensive fallback design
@@ -20,26 +20,27 @@ I am a third-year **B.Tech Computer Science & Engineering** student at **REVA Un
 
 ### Featured Projects
 
-#### 1. [MediTrace](https://github.com/usha1101/MediTrace) — Ambient Clinical Copilot with Real-Time Safety Verification
+#### 1. [LOGIPULSE (`Logistics`)](https://github.com/usha1101/Logistics) — Self-Optimizing Logistics Digital Twin *(Primary Featured Project)*
+> **FastAPI · SQLAlchemy 2.0 · Alembic · NetworkX · Google OR-Tools · Multi-Agent AI · React 19 · TypeScript · Docker**
+- Full-stack supply chain digital twin combining a 12-stage modular FastAPI backend (13 Alembic migrations, Argon2 + JWT RBAC, Redis Pub/Sub simulation worker, ReportLab PDF reporting) with an 11-view React 19 + TypeScript command center (Leaflet network maps, Three.js 3D scene, Recharts).
+- Implements a **6-agent AI intelligence layer** (`Coordinator`, `DisruptionAnalysis`, `Routing`, `Fleet`, `Warehouse`, `OrderPriority`) paired with **Google OR-Tools** recovery optimization.
+- **Verified Quality:** **441 backend unit and integration tests passing** (`pytest`) and zero TypeScript errors (`tsc -b --noEmit`).
+
+#### 2. [CrimeTrace AI – AI Crime Scene Sketch Generator (`mindsync-t1-22`)](https://github.com/Hackfest-X-Saividya/mindsync-t1-22) · [Live Demo](https://ushashree11-mindsync-t1-22.static.hf.space/index.html)
+> **FastAPI · React 18 · TypeScript · Llama 3.3 70B · Whisper v3 Turbo · SDXL Lightning · MediaPipe · Real-ESRGAN · Docker**
+- Forensic composite synthesis and cognitive witness interview platform built for HackFest 2026 (`Team MindSync T1-22`), supporting **7 languages** via dual-engine speech-to-text (Web Speech API + Groq Whisper) and Llama 3.3 70B structured 9-part facial anatomy extraction.
+- Synthesizes **1024×1024 forensic graphite sketches and photorealistic composites** using RealVisXL V4.0 Lightning + Sketch LoRA, with 468-landmark MediaPipe/OpenCV surgical inpainting, craniofacial sliders, Real-ESRGAN 4K PDF/PNG dossier export, RBAC officer management, and a **SHA-256 tamper-evident chain-of-custody audit log**.
+- *Contributors (Team MindSync T1-22):* Built by [@nithinreddy18](https://github.com/nithinreddy18) and [@usha1101](https://github.com/usha1101).
+
+#### 3. [CampusResolve](https://github.com/usha1101/CampusResolve-Smart-Campus-Complaint-and-Grievance-Management-System) — Smart Campus Grievance Management System
+> **FastAPI · SQLAlchemy 2.0 · Alembic · Google Gemini · React 19 · Tailwind CSS v4 · Supabase Storage**
+- Full-stack role-based grievance platform (`Student`, `Staff`, `Admin`) featuring an enforced complaint state machine, audit status history, attachment upload security, SLA analytics, and defensive Google Gemini AI triage (`21 passing tests`).
+
+#### 4. [MediTrace](https://github.com/usha1101/MediTrace) — Ambient Clinical Copilot with Real-Time Safety Verification
 > **LangGraph · Google Gemini · Qdrant RAG · faster-whisper · FastAPI · Streamlit**
 - Built a 7-stage stateful **LangGraph** clinical workflow separating input validation, structured clinical entity extraction, Qdrant RAG guideline retrieval, real-time allergy/medication safety verification, and evidence-grounded SOAP note generation.
 - Supports local on-device audio transcription (`faster-whisper`) alongside deterministic offline mock engines for testing and development.
 - **Verified Quality:** **493 automated tests passing** (`pytest`) covering unit services, API endpoints, client error handling, and full LangGraph workflows.
-
-#### 2. [LOGIPULSE (`Logistics`)](https://github.com/usha1101/Logistics) — Self-Optimizing Logistics Digital Twin
-> **FastAPI · SQLAlchemy 2.0 · Alembic · NetworkX · Google OR-Tools · Multi-Agent AI · React 19 · TypeScript · Docker**
-- Full-stack supply chain digital twin combining a 12-stage modular FastAPI backend (13 Alembic migrations, Argon2 + JWT RBAC, Redis Pub/Sub simulation worker, ReportLab PDF reporting) with an 11-view React 19 + TypeScript command center (Leaflet network maps, Three.js 3D scene, Recharts).
-- Implements a **6-agent AI intelligence layer** (`Coordinator`, `DisruptionAnalysis`, `Routing`, `Fleet`, `Warehouse`, `OrderPriority`) paired with **Google OR-Tools** recovery optimization.
-- **Verified Quality:** **441 backend unit and integration tests passing** (`pytest`).
-
-#### 3. [ZeroGuard (`CyberSecurity-Project`)](https://github.com/usha1101/CyberSecurity-Project) — AI Zero-Day & Logic Flaw Detection Engine
-> **Python AST · Groq / Gemini / Ollama · CVSS v3.1 · FastAPI · Node.js**
-- Tri-engine AppSec analyzer pairing deterministic Python AST sink/source triage with multi-provider LLM semantic reasoning (Groq, Gemini, Ollama, plus offline heuristic fallback) to uncover multi-step logic flaws such as TOCTOU race conditions, mass assignment, and unsafe deserialization.
-- Generates taint flow graphs, computes **FIRST.org CVSS v3.1** vectors, and produces AST-verified self-healing unified diff patches (`24 passing tests`).
-
-#### 4. [CampusResolve](https://github.com/usha1101/CampusResolve-Smart-Campus-Complaint-and-Grievance-Management-System) — Smart Campus Grievance Management System
-> **FastAPI · SQLAlchemy 2.0 · Alembic · Google Gemini · React 19 · Tailwind CSS v4 · Supabase Storage**
-- Full-stack role-based grievance platform (`Student`, `Staff`, `Admin`) featuring an enforced complaint state machine, audit status history, attachment upload security, SLA analytics, and defensive Google Gemini AI triage (`21 passing tests`).
 
 #### 5. [PeriShield AI (`Large-Scale-Time-Series-Forecasting-System`)](https://github.com/usha1101/Large-Scale-Time-Series-Forecasting-System) — Hybrid Perishable Demand Forecasting
 > **PyTorch LSTM · Scikit-learn · XGBoost · FastAPI · React · Docker**
@@ -68,11 +69,11 @@ I am a third-year **B.Tech Computer Science & Engineering** student at **REVA Un
 | Category | Technologies |
 | :--- | :--- |
 | **Languages** | Python, JavaScript, TypeScript, SQL, HTML5, CSS3 |
-| **AI Engineering & Automation** | LangGraph, Multi-Agent Systems, RAG, Qdrant, Google Gemini API, Groq API, Ollama, Hugging Face Transformers (`CodeT5`), `faster-whisper`, Python AST Analysis |
-| **Machine Learning & Optimization** | PyTorch (LSTM), Scikit-learn, XGBoost, Google OR-Tools, NetworkX, Pandas, NumPy, Matplotlib, Seaborn |
-| **Backend Engineering** | FastAPI, Flask, Uvicorn, Gunicorn, Pydantic v2, SQLAlchemy 2.0, Alembic, JWT / RBAC, Argon2 / bcrypt, REST APIs, Redis Pub/Sub |
-| **Frontend & Visualization** | React 19, Vite, TypeScript, Tailwind CSS v4, TanStack Query, Streamlit, Leaflet, Three.js, Recharts |
-| **Databases, DevOps & Testing** | PostgreSQL, SQLite, Supabase Storage, Docker, Docker Compose, Pytest, `httpx`, Git & GitHub |
+| **AI Engineering & Generative AI** | LangGraph, Multi-Agent Systems, RAG, Qdrant, Google Gemini API, Groq (Llama 3.3 / Whisper), Ollama, Hugging Face Diffusers (SDXL Lightning / LoRA), CodeT5, `faster-whisper`, Python AST Analysis |
+| **Machine Learning, CV & Optimization** | PyTorch (LSTM / Real-ESRGAN), Scikit-learn, XGBoost, MediaPipe, OpenCV, Google OR-Tools, NetworkX, Pandas, NumPy, Matplotlib, Seaborn |
+| **Backend Engineering** | FastAPI, Flask, Uvicorn, Gunicorn, Pydantic v2, SQLAlchemy 2.0, Alembic, JWT / RBAC, Argon2 / bcrypt, REST APIs, Redis Pub/Sub, ReportLab |
+| **Frontend & Visualization** | React 18/19, Vite, TypeScript, Tailwind CSS, TanStack Query, Streamlit, Leaflet, Three.js, Recharts |
+| **Databases, DevOps & Testing** | PostgreSQL, SQLite, Supabase Storage, Docker, Docker Compose, Hugging Face Spaces, Pytest, `httpx`, Git & GitHub |
 
 ---
 
